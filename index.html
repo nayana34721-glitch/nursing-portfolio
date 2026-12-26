@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navyashree G | Nursing Journey</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;background:#0c0a12;color:#eeeaf4;
+ font-family:Arial,sans-serif;line-height:1.7;
+}
+nav{
+ position:sticky;top:10px;z-index:5;
+ margin:12px 4%;padding:12px 20px;
+ background:#191422;border:1px solid #393044;
+ border-radius:40px;display:flex;
+ align-items:center;justify-content:space-between;
+}
+.logo{
+ border:2px solid #e8c27c;border-radius:50%;
+ width:48px;height:48px;display:grid;
+ place-items:center;color:#e8c27c;
+ font: bold 25px Georgia;
+}
+.menu{
+ background:none;border:none;color:white;
+ font-size:28px;cursor:pointer;
+}
+#links{
+ display:none;position:absolute;top:65px;
+ right:0;background:#211a2d;padding:18px;
+ border-radius:15px;min-width:170px;
+}
+#links a{
+ display:block;color:#f0cd89;
+ text-decoration:none;padding:8px;
+}
+header{text-align:center;padding:45px 20px}
+.profile{
+ width:150px;height:150px;border-radius:50%;
+ object-fit:cover;border:3px solid #e8c27c;
+}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.3}
+h1{font-size:42px;margin:18px 0 5px}
+h2{font-size:32px;text-align:center}
+h3{font-size:23px;margin:8px 0}
+.gold{color:#f0cd89}
+p{color:#c6c0d1}
+.tag{
+ display:inline-block;color:#f0cd89;
+ background:#21192e;border:1px solid #40334d;
+ padding:5px 16px;border-radius:25px;
+ font-size:12px;letter-spacing:2px;
+}
+section{max-width:850px;margin:55px auto;padding:0 5%}
+.line{
+ width:80px;height:5px;border-radius:8px;
+ background:linear-gradient(90deg,#e8c27c,#b8a0e4);
+ margin:20px auto 30px;
+}
+.card{
+ background:#16111f;border:1px solid #30273c;
+ border-radius:24px;padding:24px;margin:18px 0;
+}
+.inner{
+ background:#100d19;border:1px solid #30273c;
+ padding:16px;border-radius:15px;margin:12px 0;
+}
+.rank{border:1px solid #ac8952;color:#f0cd89}
+.gallery{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:12px;
+}
+.gallery img{
+ width:100%;height:180px;object-fit:cover;
+ border-radius:14px;cursor:pointer;
+}
+button{cursor:pointer}
+footer{
+ text-align:center;padding:25px;
+ border-top:1px solid #40334d;color:#e8c27c;
+}
+#viewer{
+ display:none;position:fixed;inset:0;
+ background:#000e;z-index:20;
+ align-items:center;justify-content:center;
+}
+#viewer img{max-width:95%;max-height:85%}
+#viewer button{
+ position:absolute;right:20px;top:20px;
+ background:white;border:0;border-radius:50%;
+ font-size:25px;width:42px;height:42px;
+}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="logo">N</div>
+ <button class="menu" onclick="toggleMenu()">☰</button>
+ <div id="links">
+ <a href="#home">Home</a>
+ <a href="#about">About</a>
+ <a href="#academic">Academic</a>
+ <a href="#timeline">Journey</a>
+ <a href="#duty">Clinical Duty</a>
+ <a href="#gallery">Gallery</a>
+ </div>
+</nav>
+
+<header id="home">
+ <img class="profile" src="profile.jpg" alt="Profile">
+ <h1>Navyashree G</h1>
+ <div class="gold">Final Year Nursing Student</div>
+ <p>My Nursing Journey & Memories</p>
+ <span class="tag">NURSING PORTFOLIO</span>
+</header>
+
+<section id="about">
+ <center><span class="tag">STORY & FOUNDATION</span></center>
+ <h2>About My Journey</h2>
+ <div class="line"></div>
+ <div class="card">
+ <h3 class="gold">✧ My Story</h3>
+ <p>I am Navyashree G, a Final -year nursing
+ student at Manonidhi Institute of Nursing
+ College, Madapura.</p>
+ <p>This portfolio is a collection of my
+ nursing journey, academic achievements,
+ clinical duties and unforgettable memories.</p>
+   <h3>Manonidhi Institute of Nursing College</h3>
+<img src="institute.jpg" alt="Nursing Institute"
+     style="width:100%; max-width:500px;
+     border-radius:15px; border:2px solid gold;">
+ </div>
+</section>
+
+<section id="academic">
+ <center><span class="tag">ACADEMIC PROFILE</span></center>
+ <h2>Education & Achievements</h2>
+ <div class="line"></div>
+ <div class="card">
+ <div class="inner">
+ <small class="gold">CURRENT YEAR</small>
+ <h3>4th Year Nursing</h3>
+ <p>Manonidhi Institute of Nursing College, Madapura</p>
+ </div>
+ <div class="inner rank">
+ <small>🏆 ACADEMIC MILESTONE</small>
+ <h3>3rd Rank</h3>
+<h2>🏆 Achievements & Nursing Journey</h2>
+
+<h3>Pre-University Education</h3>
+<p>
+I am completed my Pre-University education
+at Christaraja PU College, Hanur.
+This was an important stage in my
+educational journey, where  developed
+an interest in building a career in
+the healthcare field.
+</p>
+
+<h3>Choosing Nursing Through KCET</h3>
+<p>
+After completing my PU education,
+am chose Nursing through KCET.
+i joined Manonidhi Institute of
+Nursing College, Madapura, to pursue
+my nursing education and develop
+the knowledge and skills required
+to become a professional nurse.
+</p>
+
+ </div>
+ </div>
+</section>
+
+<section id="timeline">
+ <center><span class="tag">PATH OF GROWTH</span></center>
+ <h2>My Journey Timeline</h2>
+ <div class="line"></div>
+ <div class="card">
+ <span class="tag">1ST YEAR</span>
+ <h3>Beginning of My Journey</h3>
+   <h3>First Year – 3rd Rank</h3>
+<p>
+During my first year of nursing,
+she secured third rank. This was
+a proud achievement in her
+academic journey. Her achievement
+motivated to my work harder,
+continue learning and improve
+my nursing skills.
+</p>
+
+ <p>My first year of nursing and 3rd rank achievement.</p>
+ </div>
+ <div class="card">
+ <span class="tag">2ND & 3RD YEAR</span>
+ <h3>Learning & Clinical Exposure</h3>
+   <h3>Second & Third Year – Clinical Duty</h3>
+<p>
+During her second and third years
+of nursing, she attended clinical
+duty at the Government Hospital
+in Chamarajanagar. This experience
+helped her understand hospital
+routines, patient care and the
+responsibilities of a nurse.
+She gained practical knowledge
+along with her classroom learning.
+</p>
+ 
+ </div>
+ <div class="card">
+ <span class="tag">4TH YEAR</span>
+ <h3>My Current Journey</h3>
+   <h3>Fourth Year – Dharwad Posting</h3>
+<p>
+  I am currently pursuing my
+fourth year of nursing and is
+doing my clinical posting in
+Dharwad. This posting is an
+important part of my nursing
+journey.  i was gaining practical
+experience, developing my 
+professional skills and learning
+more about patient care and
+teamwork in a hospital setting.
+</p>
+ <p>Continuing my nursing education and gaining experience.</p>
+ </div>
+</section>
+
+<section id="duty">
+ <center><span class="tag">CLINICAL EXPERIENCE</span></center>
+ <h2>Hospital Duty</h2>
+ <div class="line"></div>
+ <div class="card">
+ <h3 class="gold">Clinical Postings</h3>
+ <p>A collection of my hospital postings,
+ practical training and nursing experiences.</p>
+ <p>Every duty is a new learning experience.</p>
+ </div>
+</section>
+
+<section id="gallery">
+ <center><span class="tag">SPECIAL MOMENTS</span></center>
+ <h2>Memory Gallery</h2>
+ <div class="line"></div>
+ <div class="card">
+ <div class="gallery">
+ <img src="photo1.jpg" alt="Memory 1">
+ <img src="photo2.jpg" alt="Memory 2">
+ <img src="photo3.jpg" alt="Memory 3">
+ <img src="photo4.jpg" alt="Memory 4">
+ <img src="photo5.jpg" alt="Memory 5">
+ <img src="photo6.jpg" alt="Memory 6">
+ </div>
+ </div>
+</section>
+
+<section>
+ <center><span class="tag">FUTURE GOALS</span></center>
+ <h2>My Dream</h2>
+ <div class="line"></div>
+ <div class="card">
+ <p>To become a compassionate, skilled
+ and successful nursing professional.</p>
+ </div>
+</section>
+
+<footer>
+ <b>Navyashree G</b><br>
+ My Nursing Journey ♥
+</footer>
+
+<div id="viewer">
+ <button onclick="closePhoto()">×</button>
+ <img id="bigPhoto" alt="Memory">
+</div>
+
+<script>
+function toggleMenu(){
+ let m=document.getElementById("links");
+ m.style.display=m.style.display==="block"?"none":"block";
+}
+document.querySelectorAll("#links a").forEach(a=>{
+ a.onclick=()=>document.getElementById("links").style.display="none";
+});
+document.querySelectorAll(".gallery img").forEach(img=>{
+ img.onclick=()=>{
+ document.getElementById("bigPhoto").src=img.src;
+ document.getElementById("viewer").style.display="flex";
+ };
+});
+function closePhoto(){
+ document.getElementById("viewer").style.display="none";
+}
+</script>
+</body>
+</html>
